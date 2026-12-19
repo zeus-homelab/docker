@@ -47,6 +47,7 @@ Switch schemes in **Settings → Controls**. Keyboard works too on desktop (WASD
 - Bosses each have a hijack trick. Read BUDDY's tip.
 
 ## Project layout
+
 ```
 signal-lost/
   DESIGN.md                  living design doc (source of truth)
